@@ -1,0 +1,19 @@
+{
+  "name": "indian-super-sale",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:3d": "esbuild src/Hero3D.jsx --bundle --minify --format=iife --outfile=hero3d.bundle.js --loader:.jsx=jsx --define:process.env.NODE_ENV=\\\"production\\\"",
+    "gen:jacket": "node scripts/generate-jacket-glb.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.117.3",
+    "@react-three/fiber": "^8.17.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

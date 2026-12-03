@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-label="Indian Super Sale curated collection showcase">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="60%" stop-color="#F6EDE0"/>
+      <stop offset="100%" stop-color="#EADBC7"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3D078"/>
+      <stop offset="50%" stop-color="#C8922B"/>
+      <stop offset="100%" stop-color="#9A6A16"/>
+    </linearGradient>
+    <linearGradient id="leatherGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B86B3B"/>
+      <stop offset="55%" stop-color="#8F4B23"/>
+      <stop offset="100%" stop-color="#693314"/>
+    </linearGradient>
+    <linearGradient id="steelGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BFC6CE"/>
+      <stop offset="45%" stop-color="#F4F6F8"/>
+      <stop offset="100%" stop-color="#9099A3"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#2D1D0E" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="540" rx="28" fill="url(#bgGlow)"/>
+  <!-- Decorative Mandala Rings -->
+  <circle cx="400" cy="270" r="215" fill="none" stroke="#C8922B" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="400" cy="270" r="165" fill="none" stroke="#D94E1F" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Pedestal -->
+  <ellipse cx="400" cy="438" rx="305" ry="44" fill="#DFCBB2" opacity="0.55"/>
+  <ellipse cx="400" cy="426" rx="275" ry="34" fill="#FFF9F0" stroke="#E2CFB7" stroke-width="2"/>
+
+  <!-- Back-Left: Leather Executive Briefcase -->
+  <g transform="translate(130, 150)" filter="url(#softShadow)">
+    <path d="M90 28 C90 8, 140 8, 140 28" fill="none" stroke="#693314" stroke-width="10" stroke-linecap="round"/>
+    <rect x="18" y="28" width="194" height="142" rx="14" fill="url(#leatherGrad)"/>
+    <path d="M18 42 Q115 92 212 42 L212 38 Q212 28 202 28 L28 28 Q18 28 18 38 Z" fill="#A5592D"/>
+    <rect x="26" y="34" width="178" height="128" rx="10" fill="none" stroke="#D38E5D" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="64" y="72" width="18" height="28" rx="4" fill="url(#goldGrad)"/>
+    <rect x="148" y="72" width="18" height="28" rx="4" fill="url(#goldGrad)"/>
+  </g>
+
+  <!-- Back-Right: Folded Cotton T-Shirts -->
+  <g transform="translate(465, 132)" filter="url(#softShadow)">
+    <!-- Bottom Navy Tee -->
+    <rect x="12" y="102" width="186" height="58" rx="10" fill="#1D3557"/>
+    <path d="M72 102 Q105 118 138 102" fill="none" stroke="#13233A" stroke-width="4"/>
+    <!-- Middle Saffron Tee -->
+    <rect x="6" y="54" width="192" height="56" rx="10" fill="#D94E1F"/>
+    <path d="M68 54 Q102 72 136 54" fill="none" stroke="#A63410" stroke-width="4"/>
+    <!-- Top Ivory Tee -->
+    <rect x="14" y="10" width="180" height="52" rx="10" fill="#FAF6EE" stroke="#E2D7C5" stroke-width="1.5"/>
+    <path d="M72 10 Q104 28 136 10" fill="#EAE0D0"/>
+    <rect x="86" y="22" width="36" height="12" rx="3" fill="#0F6D5E" opacity="0.85"/>
+  </g>
+
+  <!-- Front-Center: Katlari & Cutlery Tray -->
+  <g transform="translate(235, 250)" filter="url(#softShadow)">
+    <rect x="0" y="22" width="248" height="148" rx="16" fill="#1E3C37" stroke="url(#goldGrad)" stroke-width="4"/>
+    <rect x="12" y="34" width="224" height="124" rx="10" fill="#142C28"/>
+    <!-- Spoon -->
+    <g transform="translate(44, 46)">
+      <ellipse cx="14" cy="22" rx="12" ry="18" fill="url(#steelGrad)"/>
+      <rect x="10" y="38" width="8" height="62" rx="4" fill="url(#goldGrad)"/>
+    </g>
+    <!-- Fork -->
+    <g transform="translate(96, 46)">
+      <rect x="4" y="4" width="3" height="24" rx="1.5" fill="url(#steelGrad)"/>
+      <rect x="10" y="4" width="3" height="24" rx="1.5" fill="url(#steelGrad)"/>
+      <rect x="16" y="4" width="3" height="24" rx="1.5" fill="url(#steelGrad)"/>
+      <rect x="22" y="4" width="3" height="24" rx="1.5" fill="url(#steelGrad)"/>
+      <path d="M4 26 Q14 38 25 26 Z" fill="url(#steelGrad)"/>
+      <rect x="10.5" y="32" width="8" height="68" rx="4" fill="url(#goldGrad)"/>
+    </g>
+    <!-- Knife -->
+    <g transform="translate(150, 46)">
+      <path d="M8 4 Q22 4 22 44 L8 44 Z" fill="url(#steelGrad)"/>
+      <rect x="9" y="44" width="10" height="56" rx="4" fill="url(#goldGrad)"/>
+    </g>
+    <!-- Golden Bangles Accent -->
+    <circle cx="204" cy="112" r="22" fill="none" stroke="url(#goldGrad)" stroke-width="7"/>
+    <circle cx="204" cy="112" r="15" fill="none" stroke="#F7DF9C" stroke-width="2" stroke-dasharray="3 4"/>
+  </g>
+
+  <!-- Front-Right: Ceramic Mug & Brass Diya -->
+  <g transform="translate(525, 295)" filter="url(#softShadow)">
+    <path d="M18 18 L86 18 L78 96 Q52 104 26 96 Z" fill="#0F6D5E"/>
+    <ellipse cx="52" cy="18" rx="34" ry="8" fill="#178775"/>
+    <ellipse cx="52" cy="18" rx="28" ry="5" fill="#4B2E1E"/>
+    <path d="M84 34 C106 34, 106 72, 80 74" fill="none" stroke="#0F6D5E" stroke-width="8" stroke-linecap="round"/>
+    <!-- Brass Diya -->
+    <g transform="translate(96, 62)">
+      <path d="M4 30 Q34 52 68 30 L52 44 L20 44 Z" fill="url(#goldGrad)"/>
+      <path d="M36 4 Q45 18 36 28 Q27 18 36 4 Z" fill="#FF8C24"/>
+      <path d="M36 12 Q41 20 36 26 Q31 20 36 12 Z" fill="#FFE07D"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Maharani Katlari Bangle and Vanity Organizer">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F1E4D3"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE49E"/>
+      <stop offset="50%" stop-color="#C8922B"/>
+      <stop offset="100%" stop-color="#87590E"/>
+    </linearGradient>
+    <linearGradient id="velvet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A2525"/>
+      <stop offset="100%" stop-color="#5E1212"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#29160A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Open Lid -->
+    <rect x="108" y="90" width="384" height="170" rx="20" fill="url(#velvet)" stroke="url(#gold)" stroke-width="5"/>
+    <rect x="132" y="114" width="336" height="122" rx="12" fill="#E8EEF2" stroke="url(#gold)" stroke-width="3"/>
+    <path d="M150 130 L210 218 M175 130 L225 204" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+    <!-- Base Chest -->
+    <rect x="92" y="256" width="416" height="236" rx="22" fill="url(#velvet)" stroke="url(#gold)" stroke-width="5"/>
+    <rect x="114" y="278" width="372" height="138" rx="12" fill="#460C0C"/>
+    <!-- Bangle Rod & Gold Kadas -->
+    <rect x="130" y="340" width="160" height="14" rx="7" fill="#D5B895"/>
+    <ellipse cx="165" cy="347" rx="16" ry="42" fill="none" stroke="url(#gold)" stroke-width="10"/>
+    <ellipse cx="195" cy="347" rx="16" ry="42" fill="none" stroke="#F8D882" stroke-width="10"/>
+    <ellipse cx="225" cy="347" rx="16" ry="42" fill="none" stroke="url(#gold)" stroke-width="10"/>
+    <ellipse cx="255" cy="347" rx="16" ry="42" fill="none" stroke="#D94E1F" stroke-width="8"/>
+    <!-- Jhumka & Mirror Compartments -->
+    <rect x="316" y="292" width="154" height="110" rx="10" fill="#631414" stroke="url(#gold)" stroke-width="2"/>
+    <circle cx="360" cy="346" r="22" fill="url(#gold)"/>
+    <circle cx="360" cy="346" r="10" fill="#FFF7E2"/>
+    <circle cx="424" cy="346" r="22" fill="url(#gold)"/>
+    <circle cx="424" cy="346" r="10" fill="#FFF7E2"/>
+    <!-- Drawer Pull -->
+    <rect x="262" y="446" width="76" height="16" rx="8" fill="url(#gold)"/>
+  </g>
+</svg>

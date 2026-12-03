@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Boardroom Fountain Pen and Hardbound Diary Set">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="100%" stop-color="#E7DDD0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DA88"/>
+      <stop offset="50%" stop-color="#C8922B"/>
+      <stop offset="100%" stop-color="#8C5D11"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1E1710" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Hardbound Journal -->
+    <rect x="130" y="102" width="268" height="368" rx="18" fill="#1C2632" stroke="#111821" stroke-width="4"/>
+    <rect x="148" y="102" width="18" height="368" fill="#111821"/>
+    <rect x="352" y="102" width="16" height="368" fill="#D94E1F"/>
+    <rect x="206" y="170" width="126" height="58" rx="8" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+    <line x1="224" y1="192" x2="314" y2="192" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+    <line x1="242" y1="208" x2="296" y2="208" stroke="url(#gold)" stroke-width="2" stroke-linecap="round"/>
+    <!-- Bookmark Ribbon -->
+    <path d="M250 470 L250 512 L264 498 L278 512 L278 470 Z" fill="#C8922B"/>
+    <!-- Luxury Metal Pen -->
+    <g transform="translate(418, 130) rotate(12)">
+      <rect x="0" y="0" width="28" height="270" rx="14" fill="#181A1D"/>
+      <rect x="0" y="108" width="28" height="16" fill="url(#gold)"/>
+      <rect x="24" y="22" width="6" height="86" rx="3" fill="url(#gold)"/>
+      <polygon points="4,270 24,270 14,322" fill="url(#gold)"/>
+      <circle cx="14" cy="295" r="3" fill="#181A1D"/>
+    </g>
+  </g>
+</svg>

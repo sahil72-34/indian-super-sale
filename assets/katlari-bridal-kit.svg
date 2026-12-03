@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Shagun Katlari Grooming and Accessory Kit">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F1E2D0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE299"/>
+      <stop offset="50%" stop-color="#C8922B"/>
+      <stop offset="100%" stop-color="#87590E"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#29160A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Embroidered Potli / Vanity Pouch -->
+    <path d="M168 184 Q300 220 432 184 L468 386 Q300 448 132 386 Z" fill="#0F6D5E" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M196 140 L404 140 L432 184 Q300 220 168 184 Z" fill="#178A78"/>
+    <!-- Drawstring Gold Tassels -->
+    <line x1="168" y1="184" x2="128" y2="262" stroke="url(#gold)" stroke-width="5"/>
+    <circle cx="124" cy="272" r="14" fill="url(#gold)"/>
+    <line x1="432" y1="184" x2="472" y2="262" stroke="url(#gold)" stroke-width="5"/>
+    <circle cx="476" cy="272" r="14" fill="url(#gold)"/>
+    <!-- Mirror Work Medallions -->
+    <circle cx="300" cy="296" r="46" fill="none" stroke="url(#gold)" stroke-width="6"/>
+    <circle cx="300" cy="296" r="28" fill="#E6EEF2" stroke="url(#gold)" stroke-width="3"/>
+    <circle cx="212" cy="322" r="20" fill="#E6EEF2" stroke="url(#gold)" stroke-width="4"/>
+    <circle cx="388" cy="322" r="20" fill="#E6EEF2" stroke="url(#gold)" stroke-width="4"/>
+    <!-- Front Gold Bangles -->
+    <ellipse cx="242" cy="442" rx="74" ry="26" fill="none" stroke="url(#gold)" stroke-width="14"/>
+    <ellipse cx="358" cy="452" rx="74" ry="26" fill="none" stroke="#D94E1F" stroke-width="12"/>
+  </g>
+</svg>

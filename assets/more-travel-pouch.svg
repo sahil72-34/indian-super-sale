@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Woven Canvas Everyday Carry and Travel Pouch">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F5"/>
+      <stop offset="100%" stop-color="#EAE0D1"/>
+    </radialGradient>
+    <linearGradient id="canvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D2BEA0"/>
+      <stop offset="100%" stop-color="#AC9370"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6D57A"/>
+      <stop offset="100%" stop-color="#9A6A16"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#281C10" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Side Strap -->
+    <path d="M474 236 C530 236, 530 336, 474 336" fill="none" stroke="#7B401D" stroke-width="18" stroke-linecap="round"/>
+    <!-- Main Canvas Pouch -->
+    <rect x="116" y="176" width="368" height="252" rx="32" fill="url(#canvas)" stroke="#8F7757" stroke-width="3"/>
+    <!-- Leather Base & Top Trim -->
+    <path d="M116 352 L484 352 L484 396 Q484 428 452 428 L148 428 Q116 428 116 396 Z" fill="#7B401D"/>
+    <rect x="116" y="176" width="368" height="44" rx="18" fill="#8D4B23"/>
+    <!-- Brass Zipper & Leather Tab -->
+    <line x1="142" y1="198" x2="458" y2="198" stroke="url(#brass)" stroke-width="8" stroke-dasharray="6 4"/>
+    <rect x="272" y="186" width="56" height="24" rx="8" fill="url(#brass)"/>
+    <!-- Front Patch -->
+    <rect x="234" y="256" width="132" height="58" rx="10" fill="#7B401D" stroke="#C8922B" stroke-width="2"/>
+    <line x1="254" y1="285" x2="346" y2="285" stroke="#FAF7F2" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Workday Matte Flask and Ergonomic Desk Set">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAFAF8"/>
+      <stop offset="100%" stop-color="#E4E1DA"/>
+    </radialGradient>
+    <linearGradient id="matte" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E2024"/>
+      <stop offset="45%" stop-color="#383C42"/>
+      <stop offset="100%" stop-color="#15171A"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#141619" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <!-- Desk Pad -->
+  <rect x="68" y="348" width="464" height="160" rx="18" fill="#2E3238" filter="url(#sh)"/>
+  <rect x="82" y="362" width="436" height="132" rx="12" fill="none" stroke="#525862" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <!-- Insulated Matte Flask -->
+  <g transform="translate(132, 102)" filter="url(#sh)">
+    <rect x="26" y="0" width="60" height="32" rx="8" fill="#C8922B"/>
+    <rect x="34" y="28" width="44" height="16" fill="#9FA6AE"/>
+    <path d="M16 44 Q16 28 36 28 L76 28 Q96 28 96 44 L96 312 Q96 326 80 326 L32 326 Q16 326 16 312 Z" fill="url(#matte)"/>
+    <rect x="44" y="128" width="24" height="64" rx="4" fill="#C8922B" opacity="0.9"/>
+  </g>
+  <!-- Organizer Tray & Phone Dock -->
+  <g transform="translate(274, 240)" filter="url(#sh)">
+    <rect x="0" y="96" width="218" height="128" rx="16" fill="#1C1E22" stroke="#474C54" stroke-width="2"/>
+    <!-- Upright Phone Stand -->
+    <rect x="26" y="0" width="88" height="166" rx="16" fill="#121417" stroke="#646B75" stroke-width="3"/>
+    <rect x="34" y="14" width="72" height="138" rx="10" fill="#0F6D5E"/>
+    <circle cx="70" cy="70" r="18" fill="#FAF7F2" opacity="0.2"/>
+    <!-- Earbuds Case & Mouse -->
+    <rect x="134" y="120" width="60" height="46" rx="14" fill="#D94E1F"/>
+    <ellipse cx="164" cy="192" rx="28" ry="18" fill="#3B4048"/>
+  </g>
+</svg>

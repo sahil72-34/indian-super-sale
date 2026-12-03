@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INDIAN SUPER SALE — Katlari, Professional Gear, T-Shirts &amp; More</title>
+  <meta name="description" content="Shop INDIAN SUPER SALE for curated Katlari &amp; Cutlery sets, Executive Professional Items, Premium Cotton T-Shirts, and Festive Lifestyle Collections with Pan-India delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Line -->
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+  <!-- Slit-Wipe Agency Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="pl-scan"></div>
+    <div class="pl-flash"></div>
+    <div class="pl-brand">
+      <span class="brand-mark">IS</span>
+      <span class="pl-title">INDIAN SUPER SALE</span>
+    </div>
+  </div>
+
+  <!-- Top Announcement Ribbon -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <p>
+        <span class="pill-tag">MEGA SALE LIVE</span>
+        Use code <strong>SUPER10</strong> for 10% OFF &bull; <strong>INDIA20</strong> for 20% OFF orders above ₹1,999 &bull; Free Shipping ₹999+
+      </p>
+      <div class="countdown" aria-label="Sale countdown">
+        <span>Ends in</span>
+        <strong id="saleTimer">08:42:19</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="INDIAN SUPER SALE Home">
+        <span class="brand-mark" aria-hidden="true">IS</span>
+        <span class="brand-text">
+          <strong>INDIAN SUPER SALE</strong>
+          <small>Katlari &bull; Pro Gear &bull; T-Shirts</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Collections">
+        <a href="#catalog" data-nav-cat="all" class="nav-link active">All Deals</a>
+        <a href="#catalog" data-nav-cat="katlari" class="nav-link">Katlari &amp; Cutlery</a>
+        <a href="#catalog" data-nav-cat="professional" class="nav-link">Professional</a>
+        <a href="#catalog" data-nav-cat="tshirts" class="nav-link">T-Shirts</a>
+        <a href="#catalog" data-nav-cat="more" class="nav-link">More Collections</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+          <input type="search" id="searchInput" placeholder="Search cutlery, leather bag, polo..." aria-label="Search products" />
+        </div>
+
+        <button class="icon-btn" id="openWishlistBtn" type="button" aria-label="Open wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button class="cart-trigger" id="openCartBtn" type="button" aria-label="Open shopping cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-pill" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Luxury 3D Fashion Hero Showcase -->
+    <section class="hero-3d-section" id="heroSection" aria-label="3D Jacket Fashion Showcase">
+      <div id="hero3dRoot">
+        <div class="fashion-hero-3d">
+          <div class="hero3d-backlight" aria-hidden="true"></div>
+          <div class="hero3d-loader" role="status" aria-label="Loading 3D Jacket">
+            <div class="loader-ring"><div class="loader-ring-inner"></div></div>
+            <span class="loader-label">INITIALIZING 3D ATELIER...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual-Row Opposing Kinetic Marquee -->
+    <section class="marquee-section" aria-label="Super Sale Highlights">
+      <div class="marquee-row">
+        <div class="marquee-track">
+          <span>KATLARi &amp; CUTLERY &bull; UP TO 50% OFF</span>
+          <span class="m-accent">EXECUTIVE LEATHER BRIEFCASES</span>
+          <span>220 GSM SUPIMA COTTON TEES</span>
+          <span class="m-accent">CODE: INDIA20 FOR 20% OFF</span>
+          <span>FREE PAN-INDIA SHIPPING ₹999+</span>
+          <span class="m-accent">BRIDAL VANITY &amp; BANGLE CHESTS</span>
+          <span>KATLARi &amp; CUTLERY &bull; UP TO 50% OFF</span>
+          <span class="m-accent">EXECUTIVE LEATHER BRIEFCASES</span>
+          <span>220 GSM SUPIMA COTTON TEES</span>
+          <span class="m-accent">CODE: INDIA20 FOR 20% OFF</span>
+          <span>FREE PAN-INDIA SHIPPING ₹999+</span>
+          <span class="m-accent">BRIDAL VANITY &amp; BANGLE CHESTS</span>
+        </div>
+      </div>
+      <div class="marquee-row marquee-reverse">
+        <div class="marquee-track">
+          <span>PIQUE OFFICE POLOS &bull; ₹699</span>
+          <span class="m-accent">MATTE INSULATED DESK COMBOS</span>
+          <span>CERAMIC KULHAD &amp; BRASS DIYAS</span>
+          <span class="m-accent">7-DAY EASY RETURNS &amp; EXCHANGES</span>
+          <span>CASH ON DELIVERY AVAILABLE</span>
+          <span class="m-accent">CODE: SUPER10 FOR INSTANT 10% OFF</span>
+          <span>PIQUE OFFICE POLOS &bull; ₹699</span>
+          <span class="m-accent">MATTE INSULATED DESK COMBOS</span>
+          <span>CERAMIC KULHAD &amp; BRASS DIYAS</span>
+          <span class="m-accent">7-DAY EASY RETURNS &amp; EXCHANGES</span>
+          <span>CASH ON DELIVERY AVAILABLE</span>
+          <span class="m-accent">CODE: SUPER10 FOR INSTANT 10% OFF</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Spotlight Cards -->
+    <section class="categories-section" id="collectionsSpotlight" aria-label="Shop by collection">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">CURATED DEPARTMENTS</span>
+            <h2 class="decode-text" data-decode="Shop by Collection">Shop by Collection</h2>
+          </div>
+          <p class="section-sub">Click any department to jump straight to its bestsellers.</p>
+        </div>
+
+        <div class="category-grid">
+          <button type="button" class="category-card bento-item" style="--bd:0ms" data-jump-cat="katlari">
+            <div class="cat-thumb">
+              <img src="assets/photos/kat-24pc-cutlery.jpg" alt="Katlari and Cutlery collection" />
+            </div>
+            <div class="cat-info">
+              <span class="cat-tag">7 Curated Sets</span>
+              <h3>Katlari &amp; Cutlery</h3>
+              <p>24-pc dining sets, copper thalis, bangle chests &amp; knives</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card bento-item" style="--bd:110ms" data-jump-cat="professional">
+            <div class="cat-thumb">
+              <img src="assets/photos/pro-executive-briefcase.jpg" alt="Professional Items collection" />
+            </div>
+            <div class="cat-info">
+              <span class="cat-tag">7 Executive Picks</span>
+              <h3>Professional Items</h3>
+              <p>Leather laptop bags, keyboards, RFID wallets &amp; desk gear</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card bento-item" style="--bd:220ms" data-jump-cat="tshirts">
+            <div class="cat-thumb">
+              <img src="assets/photos/tee-supima-3pack.jpg" alt="T-Shirts collection" />
+            </div>
+            <div class="cat-info">
+              <span class="cat-tag">7 Apparel Styles</span>
+              <h3>T-Shirts &amp; Polos</h3>
+              <p>Supima 3-packs, pique polos, henleys &amp; dry-fit tees</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card bento-item" style="--bd:330ms" data-jump-cat="more">
+            <div class="cat-thumb">
+              <img src="assets/photos/more-kulhad-gift-box.jpg" alt="More Lifestyle Collections" />
+            </div>
+            <div class="cat-info">
+              <span class="cat-tag">7 Mega Combos</span>
+              <h3>More Collections</h3>
+              <p>Kulhad boxes, duffel bags, LED lamps &amp; wooden trays</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Interactive Product Catalog -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <span class="section-kicker">INDIAN SUPER SALE CATALOG</span>
+            <h2 class="decode-text" data-decode="Featured Super Sale Deals">Featured Super Sale Deals</h2>
+          </div>
+          <div class="catalog-header-actions">
+            <div class="catalog-status" id="resultsCount">Showing 28 products</div>
+            <button type="button" class="btn btn-secondary btn-add-product" id="openAddProductBtn">
+              <span>+ Add Product</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter & Sort Bar -->
+        <div class="toolbar">
+          <div class="category-tabs" role="tablist" aria-label="Filter by category">
+            <button type="button" class="tab-btn active" data-cat="all" role="tab" aria-selected="true">All Collections</button>
+            <button type="button" class="tab-btn" data-cat="katlari" role="tab" aria-selected="false">Katlari &amp; Cutlery</button>
+            <button type="button" class="tab-btn" data-cat="professional" role="tab" aria-selected="false">Professional Items</button>
+            <button type="button" class="tab-btn" data-cat="tshirts" role="tab" aria-selected="false">T-Shirts</button>
+            <button type="button" class="tab-btn" data-cat="more" role="tab" aria-selected="false">More Collections</button>
+          </div>
+
+          <div class="filter-controls">
+            <select id="priceFilter" aria-label="Filter by price">
+              <option value="all">All Prices</option>
+              <option value="under-999">Under ₹999</option>
+              <option value="1000-1799">₹1,000 – ₹1,799</option>
+              <option value="1800-plus">₹1,800 &amp; Above</option>
+            </select>
+
+            <select id="sortSelect" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="discount">Biggest Discount %</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Active Filter Pills / Reset -->
+        <div class="product-grid" id="productGrid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="emptyState">
+          <div class="empty-icon">🔍</div>
+          <h3>No matching items found</h3>
+          <p>Try clearing your search or switching back to all collections.</p>
+          <button type="button" class="btn btn-primary" id="resetFiltersBtn">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo Split Banner -->
+    <section class="promo-banner">
+      <div class="container promo-card">
+        <div class="promo-text">
+          <span class="pill-tag">BUNDLE &amp; SAVE MORE</span>
+          <h2>Upgrade Your Kitchen, Desk &amp; Wardrobe in One Cart</h2>
+          <p>
+            Mix and match any Katlari gift set, Executive briefcase, or Cotton T-Shirt pack.
+            Apply <strong>INDIA20</strong> at checkout on carts over ₹1,999 for an extra 20% instant savings.
+          </p>
+          <div class="promo-actions">
+            <button type="button" class="btn btn-primary" id="applyPromoQuickBtn">Copy Code INDIA20</button>
+            <a href="#catalog" class="btn btn-ghost">Continue Shopping</a>
+          </div>
+        </div>
+        <div class="promo-highlights">
+          <div class="perk-box">
+            <strong>🚚 Free Delivery</strong>
+            <span>On orders ₹999+ across 19,000+ Indian PIN codes</span>
+          </div>
+          <div class="perk-box">
+            <strong>💳 Pay Your Way</strong>
+            <span>UPI, Cards, NetBanking &amp; Cash on Delivery</span>
+          </div>
+          <div class="perk-box">
+            <strong>🔄 7-Day Returns</strong>
+            <span>Hassle-free doorstep exchange &amp; size swaps</span>
+          </div>
+          <div class="perk-box">
+            <strong>✨ Quality Checked</strong>
+            <span>100% genuine steel, cotton &amp; leather craftsmanship</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">VERIFIED BUYERS</span>
+            <h2 class="decode-text" data-decode="Loved Across India">Loved Across India</h2>
+          </div>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card fade-up" style="--d:0">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Ordered the Royal 24-Piece Cutlery Set and Maharani Katlari Box for my sister's housewarming. Packaging felt like a boutique store!"</p>
+            <footer><strong>Priya Deshmukh</strong> &bull; Pune, MH</footer>
+          </article>
+          <article class="review-card fade-up" style="--d:1">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"The Cognac Laptop Briefcase and Olive Pique Polo look sharp in client meetings. Great value during the Super Sale."</p>
+            <footer><strong>Rohan Malhotra</strong> &bull; Gurugram, HR</footer>
+          </article>
+          <article class="review-card fade-up" style="--d:2">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Supima 3-pack tees didn't shrink a millimeter after 4 washes, and the Kulhad mug gift box made a lovely Diwali present."</p>
+            <footer><strong>Ananya Iyer</strong> &bull; Bengaluru, KA</footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll-Lit Shopping Process Rail -->
+    <section class="process-section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">HOW IT WORKS</span>
+            <h2 class="decode-text" data-decode="Seamless Super Sale Experience">Seamless Super Sale Experience</h2>
+          </div>
+        </div>
+        <div class="process-grid">
+          <div class="process-rail" aria-hidden="true"><div class="process-rail-fill" id="processRailFill"></div></div>
+          <div class="process-step" data-step="0">
+            <span class="step-num">01</span>
+            <h3>Explore Collections</h3>
+            <p>Filter across Katlari, Professional Gear, Cotton T-Shirts &amp; Lifestyle Combos.</p>
+          </div>
+          <div class="process-step" data-step="1">
+            <span class="step-num">02</span>
+            <h3>Select Your Fit</h3>
+            <p>Pick your preferred finish, set size, or T-shirt fit inside Quick View.</p>
+          </div>
+          <div class="process-step" data-step="2">
+            <span class="step-num">03</span>
+            <h3>Unlock Sale Codes</h3>
+            <p>Apply SUPER10 or INDIA20 in your cart for extra instant savings.</p>
+          </div>
+          <div class="process-step" data-step="3">
+            <span class="step-num">04</span>
+            <h3>Express Doorstep Delivery</h3>
+            <p>Enjoy free shipping on ₹999+ orders with UPI or Cash on Delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">COMMON QUESTIONS</span>
+            <h2 class="decode-text" data-decode="Quick Answers">Quick Answers</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What is included in the Katlari &amp; Cutlery collection?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Our Katlari &amp; Cutlery range includes 304 food-grade stainless steel dining sets, forged brass-finish serving ladles, traditional Maharani bangle &amp; vanity chests, and bridal potli grooming kits.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How do I apply SUPER10 or INDIA20 promo codes?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Open your Cart drawer at any time and type <strong>SUPER10</strong> for 10% off any order, or <strong>INDIA20</strong> for 20% off orders of ₹1,999 or more.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Are Cotton T-Shirts pre-shrunk and exchangeable?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes! All 220 GSM Supima tees and pique polos are bio-washed and pre-shrunk, backed by 7-day hassle-free size exchanges across India.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">IS</span>
+          <span class="brand-text">
+            <strong>INDIAN SUPER SALE</strong>
+            <small>Curated Everyday &amp; Festive Store</small>
+          </span>
+        </div>
+        <p>
+          Bringing together finest Indian Katlari &amp; dining cutlery, smart professional gear,
+          everyday cotton T-shirts, and thoughtful lifestyle combos at honest super-sale prices.
+        </p>
+      </div>
+
+      <div>
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#catalog" data-nav-cat="katlari">Katlari &amp; Cutlery</a></li>
+          <li><a href="#catalog" data-nav-cat="professional">Professional Items</a></li>
+          <li><a href="#catalog" data-nav-cat="tshirts">Cotton T-Shirts &amp; Polos</a></li>
+          <li><a href="#catalog" data-nav-cat="more">More Collections</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Customer Care</h4>
+        <ul>
+          <li>Support: care@indiansupersale.in</li>
+          <li>Toll-Free: 1800-102-SALE</li>
+          <li>Mon–Sat, 9 AM – 8 PM IST</li>
+          <li>7-Day Easy Returns &amp; Exchanges</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Get Flash Sale Alerts</h4>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required aria-label="Email for sale alerts" />
+          <button type="submit" class="btn btn-primary">Join</button>
+        </form>
+        <p class="tiny-note">No spam. Only early access to festive super-sale drops.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 INDIAN SUPER SALE. All rights reserved.</span>
+      <span>Static E-Commerce Showcase &bull; Prices in INR (₹)</span>
+    </div>
+  </footer>
+
+  <!-- Product Quick View Modal -->
+  <div class="modal-backdrop hidden" id="productModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card product-modal">
+      <button type="button" class="modal-close" id="closeProductModal" aria-label="Close product details">&times;</button>
+      <div class="modal-body" id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <aside class="drawer-backdrop hidden" id="cartBackdrop" aria-hidden="true">
+    <div class="drawer" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+      <div class="drawer-header">
+        <div>
+          <h3>Your Cart</h3>
+          <small id="cartHeaderSubtitle">0 items selected</small>
+        </div>
+        <button type="button" class="drawer-close" id="closeCartBtn" aria-label="Close cart">&times;</button>
+      </div>
+
+      <div class="shipping-meter">
+        <p id="shippingText">Add ₹999 more for <strong>FREE Pan-India Shipping</strong></p>
+        <div class="meter-track"><div class="meter-fill" id="shippingFill"></div></div>
+      </div>
+
+      <div class="drawer-items" id="cartItemsContainer"></div>
+
+      <div class="drawer-footer">
+        <form class="promo-form" id="promoForm">
+          <input type="text" id="promoInput" placeholder="Promo code (SUPER10 / INDIA20)" aria-label="Promo code" />
+          <button type="submit" class="btn btn-secondary">Apply</button>
+        </form>
+        <div id="promoMessage" class="promo-msg"></div>
+
+        <div class="totals-list">
+          <div class="total-row"><span>Subtotal</span><span id="cartSubtotal">₹0</span></div>
+          <div class="total-row discount hidden" id="discountRow"><span>Promo Discount</span><span id="cartDiscount">-₹0</span></div>
+          <div class="total-row"><span>Shipping</span><span id="cartShipping">₹0</span></div>
+          <div class="total-row grand"><span>Total Payable</span><strong id="cartTotal">₹0</strong></div>
+        </div>
+
+        <div class="drawer-cta-stack">
+          <button type="button" class="btn btn-whatsapp btn-block" id="sendCartWhatsappBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.87 11.87 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.45 18.31h-.01a9.88 9.88 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.87 9.87 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+            </svg>
+            Send Order on WhatsApp (9664973981)
+          </button>
+          <button type="button" class="btn btn-primary btn-block" id="proceedCheckoutBtn">Proceed to Checkout</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Slide-Over Wishlist Drawer -->
+  <aside class="drawer-backdrop hidden" id="wishlistBackdrop" aria-hidden="true">
+    <div class="drawer" role="dialog" aria-modal="true" aria-label="Saved Wishlist">
+      <div class="drawer-header">
+        <div>
+          <h3>Saved Wishlist</h3>
+          <small>Your favourite Super Sale picks</small>
+        </div>
+        <button type="button" class="drawer-close" id="closeWishlistBtn" aria-label="Close wishlist">&times;</button>
+      </div>
+      <div class="drawer-items" id="wishlistItemsContainer"></div>
+    </div>
+  </aside>
+
+  <!-- Static Demo Checkout Modal -->
+  <div class="modal-backdrop hidden" id="checkoutBackdrop" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-card checkout-modal">
+      <button type="button" class="modal-close" id="closeCheckoutModal" aria-label="Close checkout">&times;</button>
+      <div id="checkoutBody">
+        <h2 id="checkoutTitle">Express Checkout</h2>
+        <p class="checkout-sub">Complete your INDIAN SUPER SALE order (Static Demo — no real payment charged).</p>
+        <form id="checkoutForm" class="checkout-form">
+          <div class="form-row">
+            <label>Full Name<input type="text" id="custName" required placeholder="e.g. Aarav Sharma" /></label>
+            <label>Mobile Number<input type="tel" id="custPhone" required placeholder="10-digit mobile" pattern="[0-9]{10}" /></label>
+          </div>
+          <label>Delivery Address<input type="text" id="custAddress" required placeholder="House No, Street, Landmark" /></label>
+          <div class="form-row">
+            <label>City<input type="text" id="custCity" required placeholder="e.g. Mumbai" /></label>
+            <label>PIN Code<input type="text" id="custPin" required placeholder="6-digit PIN" pattern="[0-9]{6}" /></label>
+          </div>
+          <div class="payment-options">
+            <span>Payment Method</span>
+            <label class="radio-pill"><input type="radio" name="payMethod" value="UPI (GPay / PhonePe)" checked /> UPI (GPay / PhonePe)</label>
+            <label class="radio-pill"><input type="radio" name="payMethod" value="Cash on Delivery" /> Cash on Delivery</label>
+            <label class="radio-pill"><input type="radio" name="payMethod" value="Credit / Debit Card" /> Credit / Debit Card</label>
+          </div>
+          <div class="checkout-summary-bar">
+            <span>Order Total:</span>
+            <strong id="checkoutTotalAmount">₹0</strong>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Place Order Now</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add New Product Popup Modal -->
+  <div class="modal-backdrop hidden" id="addProductBackdrop" role="dialog" aria-modal="true" aria-labelledby="addProductTitle">
+    <div class="modal-card checkout-modal">
+      <button type="button" class="modal-close" id="closeAddProductModal" aria-label="Close add product popup">&times;</button>
+      <h2 id="addProductTitle">Add New Product</h2>
+      <p class="checkout-sub">Create a live product with all options and instant WhatsApp ordering.</p>
+      <form id="addProductForm" class="checkout-form">
+        <label>Product Name<input type="text" id="newProdName" required placeholder="e.g. Royal Brass Thali Set" /></label>
+        <div class="form-row">
+          <label>Category
+            <select id="newProdCategory">
+              <option value="katlari">Katlari &amp; Cutlery</option>
+              <option value="professional">Professional Items</option>
+              <option value="tshirts">T-Shirts</option>
+              <option value="more">More Collections</option>
+            </select>
+          </label>
+          <label>Badge Tag<input type="text" id="newProdBadge" placeholder="e.g. New Arrival" value="New Arrival" /></label>
+        </div>
+        <div class="form-row">
+          <label>Sale Price (₹)<input type="number" id="newProdPrice" required min="99" placeholder="999" /></label>
+          <label>Original MRP (₹)<input type="number" id="newProdMrp" required min="99" placeholder="1999" /></label>
+        </div>
+        <div class="form-row">
+          <label>Sizes / Pack Options<input type="text" id="newProdVariants" required value="Standard, Medium, Large" placeholder="S, M, L, XL" /></label>
+          <label>Colors / Finishes<input type="text" id="newProdColors" required value="Royal Gold, Classic Black" placeholder="Gold, Black, Ivory" /></label>
+        </div>
+        <label>Product Photo (Choose Preset or Paste URL)
+          <select id="newProdImagePreset">
+            <option value="assets/photos/kat-24pc-cutlery.jpg">Cutlery &amp; Dining Photo</option>
+            <option value="assets/photos/kat-maharani-vanity.jpg">Katlari Bangles &amp; Box Photo</option>
+            <option value="assets/photos/pro-executive-briefcase.jpg">Leather Briefcase Photo</option>
+            <option value="assets/photos/pro-desk-flask-combo.jpg">Matte Flask &amp; Desk Photo</option>
+            <option value="assets/photos/tee-supima-3pack.jpg">Cotton T-Shirts Stack Photo</option>
+            <option value="assets/photos/tee-olive-polo.jpg">Polo T-Shirt Photo</option>
+            <option value="assets/photos/more-kulhad-gift-box.jpg">Ceramic Mugs Photo</option>
+          </select>
+        </label>
+        <label>Custom Image URL (Optional)<input type="url" id="newProdImageUrl" placeholder="https://..." /></label>
+        <label>Product Description<input type="text" id="newProdDesc" required placeholder="Short quality & material details..." /></label>
+        <button type="submit" class="btn btn-primary btn-block">Add Product to Store</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Circular Scroll-to-Top Ring -->
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top">
+    <svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true">
+      <circle cx="23" cy="23" r="20" class="ring-track"></circle>
+      <circle cx="23" cy="23" r="20" class="ring-progress" id="scrollRingProgress"></circle>
+    </svg>
+    <span class="scroll-top-arrow" aria-hidden="true">&uarr;</span>
+  </button>
+
+  <!-- Floating WhatsApp Quick Order Button -->
+  <a
+    href="https://wa.me/919664973981?text=Hi%20INDIAN%20SUPER%20SALE%2C%20I%20want%20to%20order%20a%20product!"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    id="whatsappFloatBtn"
+    aria-label="Chat or Order on WhatsApp 9664973981"
+  >
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.87 11.87 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.45 18.31h-.01a9.88 9.88 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.87 9.87 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+  <script src="hero3d.bundle.js"></script>
+</body>
+</html>

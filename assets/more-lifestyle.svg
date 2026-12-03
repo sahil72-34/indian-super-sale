@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Artisan Ceramic Kulhad Mugs, Brass Diya and Canvas Pouch">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#ECE0CF"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DA88"/>
+      <stop offset="50%" stop-color="#C8922B"/>
+      <stop offset="100%" stop-color="#8C5D11"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#281B0D" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Woven Canvas Travel Pouch (Back) -->
+    <rect x="236" y="138" width="268" height="196" rx="24" fill="#C9B395" stroke="#A68E6E" stroke-width="3"/>
+    <rect x="236" y="138" width="268" height="36" rx="14" fill="#8C4820"/>
+    <rect x="348" y="150" width="44" height="12" rx="6" fill="url(#brass)"/>
+    <!-- Ceramic Mug 1 (Terracotta + Cream Glaze) -->
+    <g transform="translate(104, 240)">
+      <path d="M18 16 L126 16 L112 174 Q72 190 32 174 Z" fill="#D94E1F"/>
+      <path d="M18 16 L126 16 L121 72 Q72 88 23 72 Z" fill="#FAF6EE"/>
+      <ellipse cx="72" cy="16" rx="54" ry="12" fill="#EFE4D2"/>
+      <ellipse cx="72" cy="16" rx="44" ry="7" fill="#52311D"/>
+    </g>
+    <!-- Ceramic Mug 2 (Peacock Teal) -->
+    <g transform="translate(242, 274)">
+      <path d="M16 14 L118 14 L106 162 Q67 176 28 162 Z" fill="#0F6D5E"/>
+      <path d="M16 14 L118 14 L114 60 Q67 74 20 60 Z" fill="#FAF6EE"/>
+      <ellipse cx="67" cy="14" rx="51" ry="11" fill="#EFE4D2"/>
+      <ellipse cx="67" cy="14" rx="41" ry="6" fill="#52311D"/>
+    </g>
+    <!-- Brass Diya Lamp -->
+    <g transform="translate(384, 344)">
+      <path d="M8 62 Q70 108 134 62 L102 92 L40 92 Z" fill="url(#brass)"/>
+      <rect x="52" y="92" width="38" height="14" rx="6" fill="#9A6A16"/>
+      <path d="M71 8 Q90 34 71 54 Q52 34 71 8 Z" fill="#FF8C24"/>
+      <path d="M71 22 Q82 38 71 50 Q60 38 71 22 Z" fill="#FFE68C"/>
+    </g>
+  </g>
+</svg>

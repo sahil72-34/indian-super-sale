@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Executive Cognac Leather Laptop Briefcase and Pen Set">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F5"/>
+      <stop offset="100%" stop-color="#EAE0D2"/>
+    </radialGradient>
+    <linearGradient id="leather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C0703E"/>
+      <stop offset="55%" stop-color="#8C4820"/>
+      <stop offset="100%" stop-color="#5C2D12"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3D078"/>
+      <stop offset="100%" stop-color="#A8741D"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#221409" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Handle -->
+    <path d="M235 162 C235 112, 365 112, 365 162" fill="none" stroke="#5C2D12" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="235" cy="162" r="10" fill="url(#brass)"/>
+    <circle cx="365" cy="162" r="10" fill="url(#brass)"/>
+    <!-- Briefcase Body -->
+    <rect x="92" y="162" width="416" height="278" rx="22" fill="url(#leather)"/>
+    <!-- Top Flap -->
+    <path d="M92 184 Q300 264 508 184 L508 176 Q508 162 492 162 L108 162 Q92 162 92 176 Z" fill="#A85B2D"/>
+    <rect x="108" y="176" width="384" height="250" rx="14" fill="none" stroke="#DBA073" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 5"/>
+    <!-- Straps & Buckles -->
+    <rect x="172" y="162" width="28" height="168" rx="6" fill="#6F3716"/>
+    <rect x="400" y="162" width="28" height="168" rx="6" fill="#6F3716"/>
+    <rect x="168" y="252" width="36" height="44" rx="6" fill="url(#brass)"/>
+    <rect x="396" y="252" width="36" height="44" rx="6" fill="url(#brass)"/>
+    <!-- Notebook + Fountain Pen Accent -->
+    <g transform="translate(362, 342) rotate(-8)">
+      <rect x="0" y="0" width="136" height="162" rx="10" fill="#1D2630" stroke="url(#brass)" stroke-width="2"/>
+      <rect x="110" y="0" width="10" height="162" fill="#D94E1F"/>
+    </g>
+    <g transform="translate(132, 466) rotate(-14)">
+      <rect x="0" y="0" width="186" height="14" rx="7" fill="#171614"/>
+      <rect x="116" y="0" width="10" height="14" fill="url(#brass)"/>
+      <polygon points="186,2 212,7 186,12" fill="url(#brass)"/>
+    </g>
+  </g>
+</svg>
